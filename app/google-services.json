@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "385855259514",
+    "firebase_url": "https://fcm-notification-b8479-default-rtdb.firebaseio.com",
+    "project_id": "fcm-notification-b8479",
+    "storage_bucket": "fcm-notification-b8479.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385855259514:android:11dbde7fcc987750ec4cc3",
+        "android_client_info": {
+          "package_name": "com.example.fcmnotifications"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChLgILXDJmAsOKdF2WXfIrnpb7RGN2V6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385855259514:android:97fa6727838a07ffec4cc3",
+        "android_client_info": {
+          "package_name": "com.example.jobschedular"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChLgILXDJmAsOKdF2WXfIrnpb7RGN2V6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385855259514:android:f43c60ed54be6936ec4cc3",
+        "android_client_info": {
+          "package_name": "com.example.sample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChLgILXDJmAsOKdF2WXfIrnpb7RGN2V6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
